@@ -1,0 +1,5 @@
+* "May the force be with you"
+* "I find you lack of faith, disturbing"
+* "I am you father"
+* "Do or Do not, there is not try"
+* "I've got a bad feeling about this"
